@@ -1,0 +1,8 @@
+{
+  "name": "FoodBridge - Smart Redistribution",
+  "description": "A modern, intelligent food redistribution platform connecting donors, NGOs, and volunteers to eliminate food waste.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
